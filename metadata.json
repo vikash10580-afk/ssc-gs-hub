@@ -1,0 +1,6 @@
+{
+  "name": "SSC Vocab Hub",
+  "description": "A comprehensive vocabulary learning and interactive mock test companion for SSC aspirants, featuring 415 high-yield PYQs for Letters A, B, and C with complete English/Hindi explanations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
